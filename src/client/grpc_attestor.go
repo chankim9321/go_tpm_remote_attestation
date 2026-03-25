@@ -30,7 +30,7 @@ import (
 const ()
 
 var (
-	address          = flag.String("host", "localhost:50051", "host:port of gRPC server")
+	address          = flag.String("host", "localhost:9001", "host:port of gRPC server")
 	grpcServerName   = flag.String("grpcservername", "verify.domain.com", "SNI for grpc server")
 	tlsCert          = flag.String("tlsCert", "certs/root-ca.crt", "tls Certificate")
 	eventLogPath     = flag.String("eventLogPath", "/sys/kernel/security/tpm0/binary_bios_measurements", "Path to the eventlog")

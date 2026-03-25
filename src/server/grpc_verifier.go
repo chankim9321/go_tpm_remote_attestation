@@ -63,7 +63,7 @@ type db struct {
 }
 
 var (
-	grpcPort    = flag.String("grpcPort", ":50051", "port of gRPC server")
+	grpcPort    = flag.String("grpcPort", ":9001", "port of gRPC server")
 	rootCert    = flag.String("rootCert", "certs/root-ca.crt", "tls Certificate")
 	signingCert = flag.String("signingCert", "certs/root-ca.crt", "tls Certificate")
 	signingKey  = flag.String("signingKey", "certs/root-ca.key", "tls Certificate")
